@@ -91,7 +91,7 @@ QDRANT_TEST_BINARY=/path/to/qdrant go test ./...
   `qdrant-cli-skill` `skill:` entity lives in the candy manifest
   `candy/plugin-qdrant/charly.yml`.
 - `.github/workflows/ci.yml` + `.github/workflows/tag-on-merge.yml` — the Go
-  gates and the CalVer tag + `CHANGELOG/` on merge.
+  gates and the the CalVer tag at every merge commit.
 
 ## Related
 
