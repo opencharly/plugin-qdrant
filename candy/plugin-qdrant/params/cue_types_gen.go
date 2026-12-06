@@ -5,26 +5,27 @@ package params
 type QdrantInput struct {
 	// method — the qdrant verb method name (the verb's PRIMARY input field, so
 	// `qdrant: health` desugars to {method: "health"}).
-	Method string `json:"method"`
+	Method string `yaml:"method,omitempty" json:"method"`
 
 	// collection — the target collection for the collection/points/snapshot methods.
-	Collection string `json:"collection,omitempty"`
+	Collection string `yaml:"collection,omitempty" json:"collection,omitempty"`
 
 	// size — the vector dimension for collection-create.
-	Size int64 `json:"size,omitempty"`
+	// (gengotypes maps CUE uint64 -> Go int64; see params/cue_types_gen.go.)
+	Size int64 `yaml:"size,omitempty" json:"size,omitempty"`
 
 	// distance — the distance metric for collection-create (default cosine).
-	Distance string `json:"distance,omitempty"`
+	Distance string `yaml:"distance,omitempty" json:"distance,omitempty"`
 
 	// id — the point id for points-upsert / points-get / points-delete.
-	Id int64 `json:"id,omitempty"`
+	Id int64 `yaml:"id,omitempty" json:"id,omitempty"`
 
 	// vector — the dense vector for points-upsert / points-query.
-	Vector []float32 `json:"vector,omitempty"`
+	Vector []float32 `yaml:"vector,omitempty" json:"vector,omitempty"`
 
 	// payload — the payload for points-upsert (scalar values only).
-	Payload map[string]any `json:"payload,omitempty"`
+	Payload map[string]any `yaml:"payload,omitempty" json:"payload,omitempty"`
 
 	// limit — the result limit for points-query / points-scroll.
-	Limit int64 `json:"limit,omitempty"`
+	Limit int64 `yaml:"limit,omitempty" json:"limit,omitempty"`
 }
