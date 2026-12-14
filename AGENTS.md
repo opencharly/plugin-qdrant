@@ -17,7 +17,7 @@ Canonical files:
 - `candy/plugin-qdrant/verb.go` — the declarative `qdrant:` check verb.
 - `candy/plugin-qdrant/config.go` — endpoint resolution.
 - `candy/plugin-qdrant/schema/qdrant.cue` — the self-contained schema.
-- `.github/workflows/ci.yml` + `.github/workflows/tag-on-merge.yml`.
+- `.github/workflows/tag-on-merge.yml`.
 - `README.md` — user overview only; never agent guidance.
 
 ## Load these skills first (R0)
